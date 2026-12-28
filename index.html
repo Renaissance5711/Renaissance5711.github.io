@@ -5,7 +5,7 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>丁文毅 · Wenyi Ding | Room</title>
-    <script type="module" crossorigin src="/assets/index.99d91b5e.js"></script>
+    <script type="module" crossorigin src="/assets/index.1f5200d5.js"></script>
     <link rel="stylesheet" href="/assets/index.814e9994.css">
   <!-- Room design and model by Rida Bounar · https://github.com/Bounar64/Room -->
 <style>
@@ -28,6 +28,12 @@
 #album footer span{font-size:14px;text-align:center}
 #album small{font:13px monospace;color:#80623e;margin-left:auto}
 @media(max-width:430px){nav button,html[lang=en] nav button{font-size:11px;padding:8px 3px}#album img{height:min(56dvh,122vw)}}
+#photos button{padding:0;display:block;width:100%}#photos img{display:block;width:100%;border-radius:6px}
+#photoStrip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}#photoStrip img{aspect-ratio:1.3;object-fit:cover}
+#openPhotos{margin-top:22px}.fifth-section .inspired{font-size:11px;opacity:.65}
+@media(max-width:968px){.second-section,.fifth-section{padding-top:0}.second-section .section-intro-wrapper,.fifth-section .section-intro-wrapper{padding:16px 4%;display:flex;justify-content:space-between}.second-section .section-title-text,.fifth-section .section-title-text{transform:none;font-size:18px}.second-section .section-number,.fifth-section .section-number{position:static;font-size:18px}.second-section .section-title-decoration{display:none}nav{display:flex;align-items:center}nav[hidden]{display:none}nav button{padding:8px 4px;font-size:11px}}
+@media(max-width:370px){nav button{padding:8px 2px!important;font-size:10px!important}}
+@media(max-width:968px){.fifth-section,.second-section{border-radius:24px 24px 0 0!important}}
 </style></head>
   <body class="light-theme">
     <div class="experience">
@@ -72,7 +78,7 @@
 
             <div class="hero-main">
               <h1 class="hero-main-title">Wenyi Ding</h1>
-              <p class="hero-main-description">丁文毅 · AI 产品与产业研究</p>
+              <p class="hero-main-description">丁文毅 · 对外经济贸易大学金融学硕士</p>
             </div>
 
             <div class="hero-second">
@@ -92,7 +98,7 @@
 
           <div class="section-intro-wrapper">
             <h1 class="section-title">
-              <span class="section-title-text">Experience</span>
+              <span class="section-title-text">Internships</span>
               <div class="section-title-decoration styleOne"></div>
               <div class="section-title-decoration styleTwo"></div>
               <div class="section-title-decoration styleThree"></div>
@@ -100,7 +106,7 @@
             <span class="section-number">01</span>
           </div>
         
-          <div class="section-detail-wrapper"><p data-en="I study finance at the University of International Business and Economics in Beijing. My work spans industry research, insurance products and AI tools.">我是丁文毅，在对外经济贸易大学攻读金融学硕士。我关注 AI 如何改变产业研究，也参与过机器人保险产品的开发。</p><figure class="campus"><img src="/img/campus.jpg" alt="对外经济贸易大学校园"><img class="brand school" src="/img/uibe.png" alt="对外经济贸易大学"></figure><div id=jobs></div></div>
+          <div class="section-detail-wrapper"><h2 data-en="Internships">实习经历</h2><p data-en="I study finance at the University of International Business and Economics in Beijing. My work spans industry research, insurance products and AI tools.">我是丁文毅，在对外经济贸易大学攻读金融学硕士。我关注 AI 如何改变产业研究，也参与过机器人保险产品的开发。</p><figure class="campus"><img src="/img/campus.jpg" alt="对外经济贸易大学校园"><img class="brand school" src="/img/uibe.png" alt="对外经济贸易大学"></figure><div id=jobs></div></div>
         </section>
 
         <div class="second-move section-margin"></div>
@@ -112,7 +118,7 @@
 
           <div class="section-intro-wrapper">
             <h1 class="section-title">
-              <span class="section-title-text">AI Lab</span>
+              <span class="section-title-text">Projects</span>
               <div class="section-title-decoration styleOne"></div>
               <div class="section-title-decoration styleTwo"></div>
               <div class="section-title-decoration styleThree"></div>
@@ -120,7 +126,7 @@
             <span class="section-number">02</span>
           </div>
         
-          <div class="section-detail-wrapper"><h2 data-en="Personal AI projects">个人 AI 项目</h2><p class="note" data-en="I adapted three open-source Skills for recurring research tasks. Each Skill sets out what to check. MCP tools query SQLite or read Stata .dta files with pandas.">我把研究中反复遇到的三个问题，写进了三个基于开源项目改编的 Skill。每个 Skill 规定先核对什么、如何处理例外，再通过 MCP 工具查询 SQLite，或用 pandas 读取 Stata 的 .dta 文件。</p><div class=demo><div class=side id=tabs></div><div class=stage id=stage></div></div><details><summary data-en="How I tested tool calls">如何发现查错数据的情况？</summary><p data-en="60 SQLite tests and 11 .dta tests passed. I also introduced 40 errors in saved SQLite traces. Row counts caught 8. Checking tool names, inputs, sources and values as well caught all 40. These checks cover preset calls only.">用 Python 比对预期结果，60 个 SQLite 用例和 11 个 .dta 用例通过。另在 SQLite 调用记录中人为加入 40 处错误。只查行数能找出 8 处，加查工具名、参数、引用来源和字段值后找出全部 40 处。测试使用预设调用。</p><div class=refs><a target="_blank" rel="noopener" href="https://github.com/Renaissance5711/stata-mcp/blob/main/tests/check_wenyi_dta.py" data-en="View .dta tests ↗">查看 .dta 测试脚本 ↗</a></div></details><div class="notebook"><h3 data-en="Xiaohongshu · AI开小差">小红书“AI开小差”</h3><p data-en="I published 30 posts, covering topics such as Chinese and international AI agents and Doubao’s interface redesign. Readers’ questions help me refine tool prompts and explanations.">累计发布 30 篇笔记，比较国内外 Agent 的实际用法，分析豆包界面改版等产品变化。根据读者的评论和私信改进工具提示与结果说明。</p><div class="sheets"><button onclick="showCover(this)" aria-label="AI 集体婚礼"><img src="/img/note1.jpg" alt="AI 集体婚礼"></button><button onclick="showCover(this)" aria-label="脑扫描重建电影"><img src="/img/note2.jpg" alt="脑扫描重建电影"></button><button onclick="showCover(this)" aria-label="谁可以慢慢长大"><img src="/img/note3.jpg" alt="谁可以慢慢长大"></button></div></div><div class="refs"><a target="_blank" rel="noopener" href="https://github.com/Renaissance5711">@Renaissance5711 ↗</a></div></div>
+          <div class="section-detail-wrapper"><h2 data-en="Personal projects">个人项目</h2><p class="note" data-en="I adapted three open-source Skills for recurring research tasks. Each Skill sets out what to check. MCP tools query SQLite or read Stata .dta files with pandas.">我把研究中反复遇到的三个问题，写进了三个基于开源项目改编的 Skill。每个 Skill 规定先核对什么、如何处理例外，再通过 MCP 工具查询 SQLite，或用 pandas 读取 Stata 的 .dta 文件。</p><div class=demo><div class=side id=tabs></div><div class=stage id=stage></div></div><details><summary data-en="How I tested tool calls">如何发现查错数据的情况？</summary><p data-en="60 SQLite tests and 11 .dta tests passed. I also introduced 40 errors in saved SQLite traces. Row counts caught 8. Checking tool names, inputs, sources and values as well caught all 40. These checks cover preset calls only.">用 Python 比对预期结果，60 个 SQLite 用例和 11 个 .dta 用例通过。另在 SQLite 调用记录中人为加入 40 处错误。只查行数能找出 8 处，加查工具名、参数、引用来源和字段值后找出全部 40 处。测试使用预设调用。</p><div class=refs><a target="_blank" rel="noopener" href="https://github.com/Renaissance5711/stata-mcp/blob/main/tests/check_wenyi_dta.py" data-en="View .dta tests ↗">查看 .dta 测试脚本 ↗</a></div></details><div class="notebook"><h3 data-en="Xiaohongshu · AI开小差">小红书“AI开小差”</h3><p data-en="I published 30 posts, covering topics such as Chinese and international AI agents and Doubao’s interface redesign. Readers’ questions help me refine tool prompts and explanations.">累计发布 30 篇笔记，比较国内外 Agent 的实际用法，分析豆包界面改版等产品变化。根据读者的评论和私信改进工具提示与结果说明。</p><div class="sheets"><button onclick="showCover(this)" aria-label="AI 集体婚礼"><img src="/img/note1.jpg" alt="AI 集体婚礼"></button><button onclick="showCover(this)" aria-label="脑扫描重建电影"><img src="/img/note2.jpg" alt="脑扫描重建电影"></button><button onclick="showCover(this)" aria-label="谁可以慢慢长大"><img src="/img/note3.jpg" alt="谁可以慢慢长大"></button></div></div><div class="refs"><a target="_blank" rel="noopener" href="https://github.com/Renaissance5711">@Renaissance5711 ↗</a></div></div>
         </section>
 
         <div class="third-move section-margin"></div>
@@ -178,11 +184,20 @@
                <p data-en="Press photographs of the event. I am not identified in these images.">赛事报道配图，非本人照片。</p>
               </div>
           </div>
+        </section>
+        <div class="fifth-move section-margin"></div>
+        <section class="section right fifth-section" id="photos">
+          <div class="progress-wrapper progress-bar-wrapper-right"><div class="progress-bar"></div></div>
+          <div class="section-intro-wrapper"><h1 class="section-title"><span class="section-title-text">Photos</span></h1><span class="section-number">05</span></div>
+          <div class="section-detail-wrapper"><h2 data-en="Personal photos">个人照片</h2>
+          <button id="openPhotos" aria-label="放大 / Enlarge"><img src="/img/p1.jpg" alt="现场演讲"></button>
+          <div id="photoStrip"><button onclick="display(0);document.getElementById('album').showModal()"><img src="/img/p1.jpg" alt="1"></button><button onclick="display(1);document.getElementById('album').showModal()"><img src="/img/p2.jpg" alt="2"></button><button onclick="display(2);document.getElementById('album').showModal()"><img src="/img/p3.jpg" alt="3"></button></div>
+          <p class="note" data-en="Select a photo to enlarge it.">点击照片放大浏览</p></div>
           <div class="inspired">Room by Rida Bounar · Inspired by bokoko33.</div>
         </section>
       </div>
     </div>
-    <nav hidden><button id="home">↑</button><button data-i="0" data-en="Experience">经历</button><button data-i="1" data-en="AI Lab">AI 作品</button><button data-i="2" data-en="Papers">论文</button><button data-i="3" data-en="Service">军旅</button><button id="moments" data-en="Gallery">个人风采</button><button id="zoom" data-en="Zoom" aria-pressed="false">近看</button><button id="lang">EN</button></nav><dialog><h3></h3><p></p><form method=dialog><button class=cta data-en="Close">关闭</button></form></dialog>
+    <nav hidden><button id="home">↑</button><button data-i="0" data-en="Internships">实习经历</button><button data-i="1" data-en="Projects">个人项目</button><button data-i="2" data-en="Papers">论文</button><button data-i="3" data-en="Service">军旅</button><button data-i="4" data-en="Photos">个人照片</button><button id="zoom" data-en="Zoom" aria-pressed="false">近看</button><button id="lang">EN</button></nav><dialog><h3></h3><p></p><form method=dialog><button class=cta data-en="Close">关闭</button></form></dialog>
 <dialog id="poster" aria-label="AI开小差"><img alt=""><button aria-label="关闭">×</button></dialog>
 <script>
 function showCover(b){const a=document.getElementById('poster');a.setAttribute('aria-label',b.firstChild.alt);a.querySelector('img').src=b.firstChild.src;a.querySelector('img').alt=b.firstChild.alt;a.onclick=()=>a.close();a.showModal()}
@@ -235,7 +250,7 @@ function selectTab(i){
 render()
 </script>
 <dialog id="album" aria-labelledby="albumTitle">
-<header><h2 id="albumTitle">个人风采</h2><small id="albumCount"></small><button aria-label="关闭 / Close" id="albumClose">×</button></header>
+<header><h2 id="albumTitle">个人照片</h2><small id="albumCount"></small><button aria-label="关闭 / Close" id="albumClose">×</button></header>
 <img id="albumPhoto" alt="">
 <footer><button id="prevShot" aria-label="上一张 / Previous">←</button><span aria-live="polite" id="shotCaption"></span><button id="nextShot" aria-label="下一张 / Next">→</button></footer>
 </dialog>
@@ -243,16 +258,16 @@ render()
 {
 const el=id=>document.getElementById(id),album=el('album'),photo=el('albumPhoto')
 let current=0,startX
-function display(n){
+window.display=function display(n){
  current=(n+3)%3
  const en=document.documentElement.lang==='en'
  const title=(en?['Presenting on stage','At a Tsinghua University research event','Presenting the Hua Hu An insurance proposal']:['现场演讲','清华大学技术创新研究中心 · 活动现场','“花护安”保险方案展示'])[current]
- el('albumTitle').textContent=en?'Personal gallery':'个人风采'
+ el('albumTitle').textContent=en?'Personal gallery':'个人照片'
  el('albumCount').textContent='0'+(current+1)+' / 03'
  photo.alt=el('shotCaption').textContent=title
  photo.src='/img/p'+(current+1)+'.jpg'
 }
-el('moments').onclick=()=>{display(0);album.showModal()}
+el('openPhotos').onclick=()=>{display(0);album.showModal()}
 el('albumClose').onclick=()=>album.close()
 el('prevShot').onclick=()=>display(current-1)
 el('nextShot').onclick=()=>display(current+1)
