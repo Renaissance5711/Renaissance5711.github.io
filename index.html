@@ -8,7 +8,15 @@
     <script type="module" crossorigin src="/assets/index.75ba79d0.js"></script>
     <link rel="stylesheet" href="/assets/index.814e9994.css">
   <!-- Room design and model by Rida Bounar · https://github.com/Bounar64/Room -->
-</head>
+<style>
+#stage{line-height:1.65;overflow-wrap:anywhere}
+#stage>small{font:12px monospace;letter-spacing:.04em;opacity:.75}
+#stage>h3{font-size:1.28em;line-height:1.4;margin:8px 0 12px}
+#stage>h4{margin:18px 0 4px;font-size:1em}
+#stage>p{margin:0;line-height:1.75}
+#stage>details{margin-top:18px;font-size:.92em}
+#tabs button{min-height:42px}
+</style></head>
   <body class="light-theme">
     <div class="experience">
       <canvas class="experience-canvas"></canvas>
@@ -100,7 +108,7 @@
             <span class="section-number">02</span>
           </div>
         
-          <div class="section-detail-wrapper"><h2 data-en="Personal AI projects">个人 AI 项目</h2><a class="ghviz" href="https://github.com/Renaissance5711" target="_blank" rel="noopener"><img src="/img/github.png" alt=""><span>@Renaissance5711 ↗<small>GITHUB · 2025.12 — 2026.12</small></span></a><img class="activity" src="/img/calendar.svg" alt="GitHub contributions"><p class=note data-en="Three research Skills connect to four SQLite tools and three tools for Stata .dta files. Explore saved examples from local tests.">我把企业筛选、竞品对比、营收分析写成 3 个 Skill，接入 4 个 SQLite 工具和 3 个 Stata 数据文件工具。下方可查看本地测试快照。</p><div class=refs><a href="https://github.com/Renaissance5711" target="_blank" rel="noopener">@Renaissance5711 ↗</a>　<a href="https://github.com/Renaissance5711/knowledge-work-plugins/tree/main/wenyi-lab" target="_blank" rel="noopener">Skills ↗</a>　<a href="https://github.com/Renaissance5711/wenyi-research-mcp/tree/main/wenyi-lab" target="_blank" rel="noopener">SQLite MCP ↗</a>　<a href="https://github.com/Renaissance5711/stata-mcp" target="_blank" rel="noopener">Stata MCP ↗</a></div><div class=demo><div class=side id=tabs></div><div class=stage id=stage></div></div><details><summary data-en="How I tested tool calls">工具调用怎么测？</summary><p data-en="60 SQLite tests and 11 .dta tests passed. I also introduced 40 errors in saved SQLite traces. Row counts caught 8. Checking tool names, inputs, sources and values as well caught all 40. These checks cover preset calls only.">用 Python 比对预期结果，60 个 SQLite 用例和 11 个 .dta 用例通过。另在 SQLite 调用记录中人为加入 40 处错误。只查行数能找出 8 处，加查工具名、参数、引用来源和字段值后找出全部 40 处。测试使用预设调用。</p><div class=refs><a target="_blank" rel="noopener" href="https://github.com/Renaissance5711/stata-mcp/blob/main/tests/check_wenyi_dta.py" data-en="View .dta tests ↗">查看 .dta 测试脚本 ↗</a></div></details><div class="notebook"><h3 data-en="Xiaohongshu · AI开小差">小红书“AI开小差”</h3><p data-en="I published 30 posts, covering topics such as Chinese and international AI agents and Doubao’s interface redesign. Readers’ questions help me refine tool prompts and explanations.">累计发布 30 篇笔记，比较国内外 Agent 的实际用法，分析豆包界面改版等产品变化。根据读者的评论和私信改进工具提示与结果说明。</p><div class="sheets"><button onclick="showCover(this)" aria-label="AI 集体婚礼"><img src="/img/note1.jpg" alt="AI 集体婚礼"></button><button onclick="showCover(this)" aria-label="脑扫描重建电影"><img src="/img/note2.jpg" alt="脑扫描重建电影"></button><button onclick="showCover(this)" aria-label="谁可以慢慢长大"><img src="/img/note3.jpg" alt="谁可以慢慢长大"></button></div></div><button class=link id=more></button></div>
+          <div class="section-detail-wrapper"><h2 data-en="Personal AI projects">个人 AI 项目</h2><p class="note" data-en="I adapted three open-source Skills for recurring research tasks. Each Skill sets out what to check. MCP tools query SQLite or read Stata .dta files with pandas.">我把研究中反复遇到的三个问题，写进了三个基于开源项目改编的 Skill。每个 Skill 规定先核对什么、如何处理例外，再通过 MCP 工具查询 SQLite，或用 pandas 读取 Stata 的 .dta 文件。</p><div class=demo><div class=side id=tabs></div><div class=stage id=stage></div></div><details><summary data-en="How I tested tool calls">如何发现查错数据的情况？</summary><p data-en="60 SQLite tests and 11 .dta tests passed. I also introduced 40 errors in saved SQLite traces. Row counts caught 8. Checking tool names, inputs, sources and values as well caught all 40. These checks cover preset calls only.">用 Python 比对预期结果，60 个 SQLite 用例和 11 个 .dta 用例通过。另在 SQLite 调用记录中人为加入 40 处错误。只查行数能找出 8 处，加查工具名、参数、引用来源和字段值后找出全部 40 处。测试使用预设调用。</p><div class=refs><a target="_blank" rel="noopener" href="https://github.com/Renaissance5711/stata-mcp/blob/main/tests/check_wenyi_dta.py" data-en="View .dta tests ↗">查看 .dta 测试脚本 ↗</a></div></details><div class="notebook"><h3 data-en="Xiaohongshu · AI开小差">小红书“AI开小差”</h3><p data-en="I published 30 posts, covering topics such as Chinese and international AI agents and Doubao’s interface redesign. Readers’ questions help me refine tool prompts and explanations.">累计发布 30 篇笔记，比较国内外 Agent 的实际用法，分析豆包界面改版等产品变化。根据读者的评论和私信改进工具提示与结果说明。</p><div class="sheets"><button onclick="showCover(this)" aria-label="AI 集体婚礼"><img src="/img/note1.jpg" alt="AI 集体婚礼"></button><button onclick="showCover(this)" aria-label="脑扫描重建电影"><img src="/img/note2.jpg" alt="脑扫描重建电影"></button><button onclick="showCover(this)" aria-label="谁可以慢慢长大"><img src="/img/note3.jpg" alt="谁可以慢慢长大"></button></div></div><div class="refs"><a target="_blank" rel="noopener" href="https://github.com/Renaissance5711">@Renaissance5711 ↗</a></div></div>
         </section>
 
         <div class="third-move section-margin"></div>
@@ -183,73 +191,36 @@ function render(){
  const badge=['rcti.png','pa.png','orient.png','bank.svg'][i]
  const photo=['center.jpg','field5.jpg'][i]
  const caption=[T('清华大学技术创新研究中心官网 · 校园横幅','Campus banner · Tsinghua RCTI website'),T('园区巡检机器狗','Robotic patrol dog')][i]
- return '<details '+(i?'':'open')+'><summary><img class="badge badge'+i+'" src="'+asset(badge)+'" alt=""><span>'+name+'<small>'+date+'　'+role+'</small></span></summary>'+(photo?'<figure><img class="workimg" src="'+asset(photo)+'" alt="'+caption+'"><figcaption>'+caption+'</figcaption></figure>':'')+'<p>'+txt+'</p>'+(i<3?'<button class=link onclick="selectTab('+i+');openLab()">'+T('查看相关个人原型 ↗','Explore personal prototype ↗')+'</button>':'')+'</details>'
+ return '<details '+(i?'':'open')+'><summary><img class="badge badge'+i+'" src="'+asset(badge)+'" alt=""><span>'+name+'<small>'+date+'　'+role+'</small></span></summary>'+(photo?'<figure><img class="workimg" src="'+asset(photo)+'" alt="'+caption+'"><figcaption>'+caption+'</figcaption></figure>':'')+'<p>'+txt+'</p>'+(i<3?'<button class=link onclick="selectTab('+i+');openLab()">'+T('查看我为这类任务改写的 Skill ↗','See my related Skill ↗')+'</button>':'')+'</details>'
  }).join('');
  $('pubs').innerHTML=[['From actor trust to governance composition: Public support for multi-actor AI governance','Technology in Society'],['新兴技术风险商业可保条件的形成机制研究','中国保险'],['人工智能保险的国际模式对我国的启示','上海保险']].map(([x,y],i)=>'<div class="pub"><button class="journal" onclick="showCover(this)"><img src="'+(window.embedded?.[['ti.png','cn.jpg','sh.jpg'][i]]||'/img/'+['ti.png','cn.jpg','sh.jpg'][i])+'" alt="'+y+'"></button><div><small>'+y+'</small>'+x+'</div></div>').join('');
  menu()
 }
 function menu(){
- const other=tab>=3
- const names=other?T(['网盘检索','价格监测','用户反馈'],['Files','Price','Feedback']):T(['企业调研','竞品对比','财报分析'],['Industry','Insurance','Finance'])
- $('tabs').innerHTML=names.map((n,j)=>'<button id=t'+j+' onclick="selectTab('+(j+(other?3:0))+')">'+n+'</button>').join('')
- $('more').textContent=other?T('← 返回研究项目','← Research projects'):T('更多原型 · 网盘检索、价格监测与用户反馈 →','More demos · Files, pricing and feedback →')
- $('more').onclick=()=>{tab=other?0:3;menu();openLab()}
+ const names=T(['企业调研','竞品对比','财报分析'],['Companies','Insurance','Revenue'])
+ $('tabs').innerHTML=names.map((n,j)=>'<button id=t'+j+' onclick="selectTab('+j+')">'+n+'</button>').join('')
  selectTab(tab)
 }
 function selectTab(i){
- if((tab>=3)!=(i>=3)){tab=i;return menu()}
- tab=i;[0,1,2].forEach(j=>$('t'+j).setAttribute('aria-pressed',j===i%3))
- if(i<3)return lab(i)
- i-=3;
- let s=$('stage');
- if(!i){
- s.innerHTML='<h3>'+T('哪一份才是要找的周报？','Which report did you mean?')+'</h3><p>'+T('输入“周报”或“访谈”，核对目录和版本后定位原件。','Try “report” or “interview”, then check the folder and version.')+'</p><input type=search id=q aria-label="Search" value="'+T('周报','report')+'"><div id=files></div><div id=view aria-live=polite></div>';
- $('q').oninput=()=>{let k=$('q').value.toLowerCase().trim();$('view').textContent='';$('files').innerHTML='';
- for(let [dir,n,v,date] of [[T('研究','Research'),T('行业周报','Weekly report'),'v1','12.10'],[T('汇报','Briefings'),T('行业周报','Weekly report'),'v2','12.12'],[T('调研','Fieldwork'),T('访谈纪要','Interview notes'),'v1','12.13']]){
- if(!k||!n.toLowerCase().includes(k))continue;
- let b=document.createElement('button');b.innerHTML='<b>'+n+' '+v+'</b><small>'+dir+'　'+date+'</small>';b.onclick=()=>{$('view').innerHTML='<button>'+T('定位原件','Locate file')+' · '+n+' '+v+'</button>';$('view').firstChild.onclick=()=>{D.querySelector('h3').textContent=T('模拟文件位置','Sample file location');D.querySelector('p').textContent=T('我的网盘','My drive')+' / '+dir+' / '+n+' '+v;D.showModal()}};$('files').append(b)}
- if(!$('files').children.length)$('files').textContent=T('没有匹配文件，请试试“周报”。','No matches. Try “report”.')};$('q').oninput()
- }else if(i===1){
- s.innerHTML='<h3>'+T('降价多少会触发提醒？','When does the price alert fire?')+'</h3><p>'+T('上月报价 200,000 元。调整本月价格，观察 5% 的降幅临界点。','Last month’s quote was ¥200,000. Change this month’s price to test the 5% threshold.')+'</p><input aria-label="CNY" id=price type=number min=1 max=1000000 value=190000><div id=result aria-live=polite></div>';
- $('price').oninput=()=>{let n=+$('price').value;$('result').innerHTML=n&&$('price').validity.valid?'<div class=row>'+T('基期指数 100','Base index 100')+'<b>'+(n/2000).toFixed(4)+'</b></div><div class=row>'+T('环比','Change')+'<b>'+((n-200000)/2000).toFixed(4)+'%</b></div>'+ (n<=190000?T('已触发降价提醒','Alert triggered'):T('未触发提醒','No alert')):T('请输入 1 到 1,000,000 的整数','Enter a whole number from 1 to 1,000,000')};$('price').oninput()
- }else{
- s.innerHTML='<h3>'+T('讨论多，口碑就差吗？','Do more mentions mean more complaints?')+'</h3><p>'+T('按车型和主题找原话，对照同一主题下的不同体验。','Compare the original comments by model and topic.')+'</p><select id=brand aria-label=Model><option>A</option><option>B</option></select> <select id=topic aria-label=Topic>'+T('<option>智能座舱</option><option>充电</option><option>辅助驾驶</option>','<option>Cockpit</option><option>Charging</option><option>Driver assistance</option>')+'</select><div id=comments aria-live=polite></div>';
- $('brand').onchange=$('topic').onchange=()=>{let rows=[['A',0,'Voice commands often lag.'],['B',1,'Fast charging works well.'],['A',1,'The charging estimate varies.'],['B',2,'Lane alerts are too frequent.'],['A',0,'The display is clear.'],['B',0,'Menus are hard to find.'],['A',2,'Parking guidance is helpful.']].filter(x=>x[0]===$('brand').value&&x[1]===$('topic').selectedIndex);$('comments').innerHTML=T('评论数 ','Count ')+rows.length+rows.map(x=>'<div class=row>“'+x[2]+'”</div>').join('')};$('brand').onchange()
- }}
-const snapshot={"companies": [{"source": "C01", "company": "星澜", "city": "合肥", "sector": "动力电池", "excerpt": "扩建电芯试验线"}, {"source": "C02", "company": "远杉", "city": "上海", "sector": "机器人", "excerpt": "设立巡检机器人研发团队"}, {"source": "C03", "company": "云堤", "city": "苏州", "sector": "机器人", "excerpt": "建设关节模组产线"}], "policies": [{"source": "A1", "field": "保障范围", "value": "第三者人身损害"}, {"source": "A2", "field": "除外责任", "value": "未授权改装"}, {"source": "A3", "field": "免赔额", "value": "2000 元"}, {"source": "B1", "field": "保障范围", "value": "第三者财产损失"}, {"source": "B2", "field": "除外责任", "value": "超出约定区域"}, {"source": "B3", "field": "免赔额", "value": "5000 元"}, {"source": "C1", "field": "保障范围", "value": "第三者人身及财产损失"}, {"source": "C2", "field": "除外责任", "value": "未披露"}, {"source": "C3", "field": "免赔额", "value": "1000 元"}], "reports": [{"source": "F01", "previous": 100.0, "current": 125.0, "delta": 25.0, "change_pct": 25.0}, {"source": "F02", "previous": 200.0, "current": 180.0, "delta": -20.0, "change_pct": -10.0}, {"source": "F03", "previous": 0.0, "current": 15.0, "delta": 15.0, "change_pct": null}]};
-function lab(i){
- const name=['Industry Research Agent','Insurance Product Copilot','Financial Research Agent'][i]
- let choices=[T(['机器人','动力电池'],['Robotics','Batteries']),T(['全部字段','保障范围','除外责任','免赔额'],['All fields','Coverage','Exclusions','Deductible']),['F01','F02','F03']][i]
- let prompt=[T('哪些企业在当地投资？','Which firms invested locally?'),T('三份保单的保障有何差异？','How do these policies differ?'),T('营收同比变化多少？','How did revenue change?')][i]
+ tab=i
+ for(let j=0;j<3;j++)$('t'+j).setAttribute('aria-pressed',j===i)
+ const [question,why,how,result]=T([
+ ['这家公司在当地做了什么？','按城市找企业时，名单只能告诉我谁出现过。写产业布局报告，还得分清企业是在建产线，还是在组建研发团队。','我让 Skill 先确认行业，再按需限定城市。MCP 查出匹配记录后，Skill 把企业名称、投资动作的原文摘录和来源编号放在一起。','我可以按城市整理投资清单，逐条回查原文。查不到时只记录筛选条件和样本范围，避免把资料缺口写成“当地没有这类企业”。'],
+ ['两款产品的保障差在哪儿？','比较保险产品时，同一项责任可能出现在不同条款里。尤其容易误读的是空白项，材料没写清楚，并不代表没有限制。','我把保障范围、除外责任和免赔额设为统一的比较项。Skill 按产品和字段组织查询，MCP 批量取数。遇到疑问，还可以单独核对某一项。','对照表里每项都带来源编号，未披露的内容单独标明。评审时可以直接定位要回查的条款，避免把缺失信息当作产品优势。'],
+ ['上期营收为零，增长怎么写？','做财报比较时，金额变化和增长率回答的是两个问题。上期营收为零时，直接套用同比公式会误导读者。','我让 Skill 先核对报告编号、期间和单位，再调用 MCP 取出两期营收。Skill 用本期减上期复算差额，并在上期非零时核验同比。','结果列出两期金额、增减额和来源。基期为零时只报增减额，注明同比无法计算。如果数字不一致，先列出差异供复核。']
+ ],[
+ ['What did the company actually do there?','A company list cannot tell me whether a firm opened a production line or built an R&D team. That distinction matters when mapping regional investment.','The Skill confirms the sector and applies an optional city filter. MCP retrieves matching records. The Skill pairs each company with a passage describing the investment and its source ID.','I can check each entry against its source. An empty search records the filters and dataset coverage without ruling out local activity.'],
+ ['Where does coverage differ?','Policies describe similar risks in different sections. A missing exclusion can easily be mistaken for unrestricted coverage.','I aligned coverage, exclusions and deductibles across products. The Skill requests a batch comparison through MCP and supports individual field checks.','Each value carries a source ID. Undisclosed terms are flagged for review so a gap in the documents cannot be mistaken for an advantage.'],
+ ['How do I report growth from zero?','A change in revenue can be measured in currency even when the prior period gives no valid denominator for a growth rate.','The Skill checks the report ID, periods and units. MCP retrieves both values. The Skill recalculates the difference and checks the rate when the prior value is nonzero.','The summary shows both values, the difference and the source. A zero base gets an explanation instead of a percentage. Conflicting figures are flagged for review.']
+ ])[i]
  const gh='https://github.com/Renaissance5711/'
  const skill=['industry-research','insurance-compare','financial-research'][i]
- const refs=[[['company_search','74-L78']],[['policy_field','79-L91'],['policy_matrix','79-L91']],[['revenue_change','92-L95']]][i]
  const source=(url,label)=>'<a href="'+gh+url+'" target="_blank" rel="noopener">'+label+' ↗</a>'
- const links=source('stata-mcp/blob/main/src/wenyi_dta.py','Stata .dta')+source('knowledge-work-plugins/blob/main/wenyi-lab/'+skill+'/SKILL.md',T('我的 Skill','My Skill'))+refs.map(([tool,lines])=>source('wenyi-research-mcp/blob/main/wenyi-lab/server.py#L'+lines,tool)).join('')
- $('stage').innerHTML='<small>'+name+'</small><div class="refs code-links">'+links+'</div><h3>'+prompt+'</h3><select id=choice aria-label="'+prompt+'">'+choices.map(v=>'<option>'+v+'</option>').join('')+'</select><div id=out aria-live=polite></div>'
- const saved=[{"total": 1, "rows": [{"source": "C02", "company": "远杉", "city": "上海", "sector": "机器人", "excerpt": "研发"}]}, {"total": 2, "rows": [{"source": "A2", "product": "A", "field": "除外责任", "value": "未授权改装"}, {"source": "C2", "product": "C", "field": "除外责任", "value": "未披露"}]}, {"source": "F01", "previous": 100.0, "current": 125.0, "delta": 25.0, "change_pct": 25.0}]
- const example=saved[i]
- const tools=['dta_companies','dta_compare','dta_revenue']
- const titles=T(['上海有哪些机器人公司？','A、C 的除外责任有何不同？','F01 的营收增幅是多少？'],['Robotics firms in Shanghai','Exclusions for A and C','Revenue growth for F01'])
- const output=i===0?T(example.rows[0].company+' · '+example.rows[0].excerpt,'Yuanshan · R&D'):i===1?T(example.rows.map(x=>x.product+' · '+x.value).join(' / '),'A · Unauthorized modifications / C · Undisclosed'):example.previous+' → '+example.current+' (+'+example.change_pct+'%)'
- $('stage').insertAdjacentHTML('beforeend','<details id="dta"><summary>Stata .dta · '+T('测试快照','Test snapshot')+'</summary><code>'+tools[i]+'</code><h3>'+titles[i]+'</h3><b>'+output+'</b><small>'+T('通过 MCP 调用 pandas 读取样例文件，未运行 Stata 命令。','MCP read a sample file with pandas. No native Stata commands ran.')+'</small></details>')
- $('choice').onchange=()=>{
- let j=$('choice').selectedIndex
- let text=''
- if(i===0){
- let rows=T(snapshot.companies.map(x=>x.source+' · '+x.company+' / '+x.city+' · '+x.excerpt),['C01 · Xinglan / Hefei · Battery pilot line expansion','C02 · Yuanshan / Shanghai · Patrol robot R&D team','C03 · Yundi / Suzhou · Joint module production line'])
- text='<code>company_search</code><p>'+T('按行业检索，保留样本编号与投资动作。','Filter by sector and retain source IDs.')+'</p>'+(j?rows.slice(0,1):rows.slice(1)).map(r=>'<div class=row>'+r+'</div>').join('')
- }else if(i===1){
- let rows=T([0,3,6].map(n=>snapshot.policies.slice(n,n+3).map(x=>x.value)),[['Bodily injury','Unapproved changes','¥2,000'],['Property damage','Outside territory','¥5,000'],['Injury and property','Undisclosed','¥1,000']])
- text='<code>policy_matrix</code><p>'+T('切换指标，横向比较三款产品的条款。','Select a field to compare three products.')+'</p><table><tr><th></th>'+choices.map((v,k)=>k&&(!j||j===k)?'<th>'+v+'</th>':'').join('')+'</tr>'+rows.map((row,r)=>'<tr><th>'+('ABC'[r])+'</th>'+row.map((v,k)=>!j||j===k+1?'<td>'+v+'<small>'+snapshot.policies[r*3+k].source+'</small></td>':'').join('')+'</tr>').join('')+'</table>'
- }else{
- let {previous:a,current:b,change_pct:pct}=snapshot.reports[j]
- text='<code>revenue_change</code><p>'+T('营收（百万元） · 上期 → 本期','Revenue (RMB m) · Prior → Current')+'</p><h3>'+a+' → '+b+'</h3><div class=row>'+T('同比变化','YoY change')+'<b>'+(a?pct.toFixed(1)+'%':T('基期为零，无法计算','Undefined: zero base'))+'</b></div>'
- }
- $('out').innerHTML=text
- };$('choice').onchange()
+ const tools=['company_search','policy_matrix · policy_field','revenue_change'][i]
+ const dta=['dta_companies','dta_compare','dta_revenue'][i]
+ const links=source('knowledge-work-plugins/blob/main/wenyi-lab/'+skill+'/SKILL.md','Skill')+source('wenyi-research-mcp/blob/main/wenyi-lab/server.py','SQLite MCP')+source('stata-mcp/blob/main/src/wenyi_dta.py','Stata MCP')
+ $('stage').innerHTML='<small>0'+(i+1)+' / 03　'+skill+'</small><h3>'+question+'</h3><p>'+why+'</p><h4>'+T('我怎么做','My approach')+'</h4><p>'+how+'</p><h4>'+T('拿到什么结果','What I get')+'</h4><p>'+result+'</p><details><summary>'+T('查看工具和源码','Tools and source code')+'</summary><p>SQLite · '+tools+'<br>Stata .dta · '+dta+'</p><div class="refs code-links">'+links+'</div></details>'
 }
-
 render()
 </script>
   </body>
