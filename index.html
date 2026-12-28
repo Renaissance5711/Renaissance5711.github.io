@@ -29,7 +29,7 @@
 #album small{font:13px monospace;color:#80623e;margin-left:auto}
 @media(max-width:430px){nav button,html[lang=en] nav button{font-size:11px;padding:8px 3px}#album img{height:min(56dvh,122vw)}}
 #photos button{padding:0;display:block;width:100%}#photos img{display:block;width:100%;border-radius:6px}
-#photoStrip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}#photoStrip img{aspect-ratio:1.3;object-fit:cover}
+#photoStrip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}#photoStrip img{aspect-ratio:1;object-fit:cover}
 #openPhotos{margin-top:22px}.fifth-section .inspired{font-size:11px;opacity:.65}
 @media(max-width:968px){.second-section,.fifth-section{padding-top:0}.second-section .section-intro-wrapper,.fifth-section .section-intro-wrapper{padding:16px 4%;display:flex;justify-content:space-between}.second-section .section-title-text,.fifth-section .section-title-text{transform:none;font-size:18px}.second-section .section-number,.fifth-section .section-number{position:static;font-size:18px}.second-section .section-title-decoration{display:none}nav{display:flex;align-items:center}nav[hidden]{display:none}nav button{padding:8px 4px;font-size:11px}}
 @media(max-width:370px){nav button{padding:8px 2px!important;font-size:10px!important}}
@@ -191,8 +191,8 @@
           <div class="section-intro-wrapper"><h1 class="section-title"><span class="section-title-text">Photos</span></h1><span class="section-number">05</span></div>
           <div class="section-detail-wrapper"><h2 data-en="Personal photos">个人照片</h2>
           <button id="openPhotos" aria-label="放大 / Enlarge"><img src="/img/p1.jpg" alt="现场演讲"></button>
-          <div id="photoStrip"><button onclick="display(0);document.getElementById('album').showModal()"><img src="/img/p1.jpg" alt="1"></button><button onclick="display(1);document.getElementById('album').showModal()"><img src="/img/p2.jpg" alt="2"></button><button onclick="display(2);document.getElementById('album').showModal()"><img src="/img/p3.jpg" alt="3"></button></div>
-          <p class="note" data-en="Select a photo to enlarge it.">点击照片放大浏览</p></div>
+          <div id="photoStrip"><button onclick="display(0);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p1.jpg" alt="现场演讲" style="object-position:center"></button><button onclick="display(1);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p2.jpg" alt="清华大学技术创新研究中心 · 活动现场" style="object-position:50% 48%"></button><button onclick="display(2);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p3.jpg" alt="“花护安”保险方案展示" style="object-position:80% 50%"></button><button onclick="display(3);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p4.jpg" alt="窗前望湖" style="object-position:70% 70%"></button><button onclick="display(4);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p5.jpg" alt="拱门之下" style="object-position:50% 80%"></button><button onclick="display(5);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p6.jpg" alt="街头回眸" style="object-position:center"></button><button onclick="display(6);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p7.jpg" alt="石墙间的取景" style="object-position:center"></button><button onclick="display(7);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p8.jpg" alt="军旅留影" style="object-position:50% 37%"></button><button onclick="display(8);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p9.jpg" alt="阶梯小憩" style="object-position:center"></button><button onclick="display(9);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p10.jpg" alt="林间溪流" style="object-position:center"></button><button onclick="display(10);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p11.jpg" alt="海鸥掠过" style="object-position:50% 65%"></button><button onclick="display(11);document.getElementById('album').showModal()"><img loading="lazy" decoding="async" src="/img/p12.jpg" alt="山间远眺" style="object-position:center"></button></div>
+          <p class="note" data-en="12 photos · Select a photo to enlarge it.">共 12 张 · 点击照片放大浏览</p></div>
           <div class="inspired">Room by Rida Bounar · Inspired by bokoko33.</div>
         </section>
       </div>
@@ -259,11 +259,11 @@ render()
 const el=id=>document.getElementById(id),album=el('album'),photo=el('albumPhoto')
 let current=0,startX
 window.display=function display(n){
- current=(n+3)%3
+ current=(n+12)%12
  const en=document.documentElement.lang==='en'
- const title=(en?['Presenting on stage','At a Tsinghua University research event','Presenting the Hua Hu An insurance proposal']:['现场演讲','清华大学技术创新研究中心 · 活动现场','“花护安”保险方案展示'])[current]
+ const title=(en?["On stage", "Tsinghua University research event", "Hua Hu An insurance presentation", "Lake view", "Beneath the arch", "A glance back", "Between stone walls", "In uniform", "On the steps", "Forest stream", "Gulls in flight", "Mountain view"]:["现场演讲", "清华大学技术创新研究中心 · 活动现场", "“花护安”保险方案展示", "窗前望湖", "拱门之下", "街头回眸", "石墙间的取景", "军旅留影", "阶梯小憩", "林间溪流", "海鸥掠过", "山间远眺"])[current]
  el('albumTitle').textContent=en?'Personal gallery':'个人照片'
- el('albumCount').textContent='0'+(current+1)+' / 03'
+ el('albumCount').textContent=String(current+1).padStart(2,'0')+' / 12'
  photo.alt=el('shotCaption').textContent=title
  photo.src='/img/p'+(current+1)+'.jpg'
 }
