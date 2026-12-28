@@ -5,7 +5,7 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>丁文毅 · Wenyi Ding | Room</title>
-    <script type="module" crossorigin src="/assets/index.75ba79d0.js"></script>
+    <script type="module" crossorigin src="/assets/index.958279c7.js"></script>
     <link rel="stylesheet" href="/assets/index.814e9994.css">
   <!-- Room design and model by Rida Bounar · https://github.com/Bounar64/Room -->
 <style>
@@ -128,7 +128,7 @@
             <span class="section-number">03</span>
           </div>
         
-          <div class="section-detail-wrapper"><h2 data-en="Publications">论文发表</h2><p class="note" data-en="Select an image to enlarge it. JET M and 清华管理评论 use custom title pages. Other covers are illustrative.">点击图片可放大。JET M 和《清华管理评论》使用自排题名页，其余封面仅作期刊展示。</p><div id=pubs></div></div>
+          <div class="section-detail-wrapper"><h2 data-en="Publications">论文发表</h2><p class="note" data-en="Select a cover to enlarge it. Covers identify the journals and may show a different issue.">点击可放大期刊封面。展示期号可能与论文刊期不同。</p><div id=pubs></div></div>
 
         </section>
         <div class="fourth-move section-margin"></div>
@@ -184,16 +184,15 @@ function render(){
  document.documentElement.lang=T('zh-CN','en');$('lang').textContent=T('EN','中文');content.forEach(e=>e.textContent=T(e.dataset.cn,e.dataset.en));$('jobs').innerHTML=[
  ['2026.01 – 2026.05',T('清华大学技术创新研究中心','Tsinghua University · RCTI'),T('研究助理','Research Assistant'),T('用 120 道测试题分析专利检索中的四类错误，参与调整文档切分和 BERT 重排，Top-5 召回率提升约 24%，无依据回答降至 5% 以内。用大模型梳理 100 余家欧洲企业的在华投资，初筛和复核耗时减少约 55%。','Analyzed four retrieval issues across 120 questions. Adjusting chunking and BERT reranking improved top-five recall by about 24%. Unsupported answers fell below 5%. Screening and reviewing over 100 European firms took about 55% less time.')],
  ['2026.05 – 2026.09',T('平安产险上海分公司','Ping An P&C Shanghai'),T('科技产品开发实习生','Product Development Intern'),T('撰写条款比对工具 PRD，梳理 20 余份访谈和 10 余款竞品条款。12 名同事试用，单次比对从 2 天缩至 3 小时，核心字段一次采纳率 86%。起草机器人三责险核心条款，首单承保 10 台巡检机器狗。','Wrote the requirements for an AI tool to compare policy terms. In a 12-person pilot, reviews fell from two days to three hours. Reviewers accepted 86% of key fields on the first pass. Our first policy covered ten robotic dogs.')],
- ['2025.08 – 2025.12',T('东方证券研究所','Orient Securities'),T('计算机组实习生','Equity Research Intern'),T('用 Python、RAG 和 SQL 解析 35 家海外科技公司的 SEC 披露文件。6 名研究员使用，核心字段准确率超过 95%，单家公司研究耗时缩短约 60%。另测算三类 AI 软件商业模式的盈亏临界点。','Built an SEC filing workflow for 35 technology firms. Six researchers used it. Key-field accuracy exceeded 95% and research time fell about 60%. Modeled break-even points for three AI software business models.')],
  ['2024.02 – 2024.05',T('徽商银行投资银行部','Huishang Bank'),T('债券承销实习生','Bond Underwriting Intern'),T('参与 3 单债务融资项目，分析发行人现金流、偿债能力与债务期限。','Analyzed cash flows and debt maturities across three debt financing projects.')]
  ].map(([date,name,role,txt],i)=>{
  const asset=file=>window.embedded?.[file]||'/img/'+file
- const badge=['rcti.png','pa.png','orient.png','bank.svg'][i]
+ const badge=['rcti.png','pa.png','bank.svg'][i]
  const photo=['center.jpg','field5.jpg'][i]
  const caption=[T('清华大学技术创新研究中心官网 · 校园横幅','Campus banner · Tsinghua RCTI website'),T('园区巡检机器狗','Robotic patrol dog')][i]
- return '<details '+(i?'':'open')+'><summary><img class="badge badge'+i+'" src="'+asset(badge)+'" alt=""><span>'+name+'<small>'+date+'　'+role+'</small></span></summary>'+(photo?'<figure><img class="workimg" src="'+asset(photo)+'" alt="'+caption+'"><figcaption>'+caption+'</figcaption></figure>':'')+'<p>'+txt+'</p>'+(i<3?'<button class=link onclick="selectTab('+i+');openLab()">'+T('查看我为这类任务改写的 Skill ↗','See my related Skill ↗')+'</button>':'')+'</details>'
+ return '<details '+(i?'':'open')+'><summary><img class="badge badge'+i+'" src="'+asset(badge)+'" alt=""><span>'+name+'<small>'+date+'　'+role+'</small></span></summary>'+(photo?'<figure><img class="workimg" src="'+asset(photo)+'" alt="'+caption+'"><figcaption>'+caption+'</figcaption></figure>':'')+'<p>'+txt+'</p>'+(i<2?'<button class=link onclick="selectTab('+i+');openLab()">'+T('查看我为这类任务改写的 Skill ↗','See my related Skill ↗')+'</button>':'')+'</details>'
  }).join('');
- $('pubs').innerHTML=[['The Organizational Location of Patent Rights: Citation Visibility and Patent Portfolio Composition in Chinese Business Groups','JET M'],['From actor trust to governance composition: Public support for multi-actor AI governance','Technology in Society'],['新兴技术风险商业可保条件的形成机制研究','中国保险'],['词元时代下赋能企业先导能力','清华管理评论']].map(([x,y],i)=>'<div class="pub"><button class="journal" onclick="showCover(this)"><img src="'+(window.embedded?.[['jetm.jpg','ti.png','cn.jpg','sh.jpg'][i]]||'/img/'+['jetm.jpg','ti.png','cn.jpg','sh.jpg'][i])+'" alt="'+y+'"></button><div><small>'+y+'</small>'+x+'</div></div>').join('');
+ $('pubs').innerHTML=[['The Organizational Location of Patent Rights: Citation Visibility and Patent Portfolio Composition in Chinese Business Groups','Journal of Engineering and Technology Management'],['From actor trust to governance composition: Public support for multi-actor AI governance','Technology in Society'],['新兴技术风险商业可保条件的形成机制研究','中国保险'],['词元时代下赋能企业先导能力','清华管理评论']].map(([x,y],i)=>'<div class="pub"><button class="journal" onclick="showCover(this)"><img src="'+(window.embedded?.[['jetm-cover.jpg','ti.png','cn.jpg','tmr.jpg'][i]]||'/img/'+['jetm-cover.jpg','ti.png','cn.jpg','tmr.jpg'][i])+'" alt="'+y+'"></button><div><small>'+y+'</small>'+x+'</div></div>').join('');
  menu()
 }
 function menu(){
