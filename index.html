@@ -5,7 +5,7 @@
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>丁文毅 · Wenyi Ding | Room</title>
-    <script type="module" crossorigin src="/assets/index.958279c7.js"></script>
+    <script type="module" crossorigin src="/assets/index.99d91b5e.js"></script>
     <link rel="stylesheet" href="/assets/index.814e9994.css">
   <!-- Room design and model by Rida Bounar · https://github.com/Bounar64/Room -->
 <style>
@@ -16,6 +16,18 @@
 #stage>p{margin:0;line-height:1.75}
 #stage>details{margin-top:18px;font-size:.92em}
 #tabs button{min-height:42px}
+#jobs .badge-bank{width:168px;height:auto;max-width:100%;padding:6px 8px;object-fit:contain}
+#jobs .badge-rcti{width:min(100%,292px);height:auto;padding:9px}
+#jobs .badge-pa{padding:0;border-radius:50%}
+#album{background:#faf9f6;color:#282724;width:min(960px,94vw);max-width:96vw;max-height:94dvh;padding:clamp(14px,3vw,28px);line-height:1.4}
+#album::backdrop{background:#171715b8;backdrop-filter:blur(7px)}
+#album header,#album footer{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#album h2{font-size:20px}#album button{font-size:22px;min-width:40px;padding:5px;border-radius:8px}
+#album button:hover{background:#ece6dd}
+#album img{display:block;width:100%;height:60dvh;object-fit:contain;background:#efede8;border-radius:6px;margin:12px 0;touch-action:pan-y}
+#album footer span{font-size:14px;text-align:center}
+#album small{font:13px monospace;color:#80623e;margin-left:auto}
+@media(max-width:430px){nav button,html[lang=en] nav button{font-size:11px;padding:8px 3px}#album img{height:min(56dvh,122vw)}}
 </style></head>
   <body class="light-theme">
     <div class="experience">
@@ -170,7 +182,7 @@
         </section>
       </div>
     </div>
-    <nav hidden><button id="home">↑</button><button data-i="0" data-en="Experience">经历</button><button data-i="1" data-en="AI Lab">AI 作品</button><button data-i="2" data-en="Papers">论文</button><button data-i="3" data-en="Service">军旅</button><button id="zoom" data-en="Zoom" aria-pressed="false">近看</button><button id="lang">EN</button></nav><dialog><h3></h3><p></p><form method=dialog><button class=cta data-en="Close">关闭</button></form></dialog>
+    <nav hidden><button id="home">↑</button><button data-i="0" data-en="Experience">经历</button><button data-i="1" data-en="AI Lab">AI 作品</button><button data-i="2" data-en="Papers">论文</button><button data-i="3" data-en="Service">军旅</button><button id="moments" data-en="Gallery">个人风采</button><button id="zoom" data-en="Zoom" aria-pressed="false">近看</button><button id="lang">EN</button></nav><dialog><h3></h3><p></p><form method=dialog><button class=cta data-en="Close">关闭</button></form></dialog>
 <dialog id="poster" aria-label="AI开小差"><img alt=""><button aria-label="关闭">×</button></dialog>
 <script>
 function showCover(b){const a=document.getElementById('poster');a.setAttribute('aria-label',b.firstChild.alt);a.querySelector('img').src=b.firstChild.src;a.querySelector('img').alt=b.firstChild.alt;a.onclick=()=>a.close();a.showModal()}
@@ -190,7 +202,7 @@ function render(){
  const badge=['rcti.png','pa.png','bank.svg'][i]
  const photo=['center.jpg','field5.jpg'][i]
  const caption=[T('清华大学技术创新研究中心官网 · 校园横幅','Campus banner · Tsinghua RCTI website'),T('园区巡检机器狗','Robotic patrol dog')][i]
- return '<details '+(i?'':'open')+'><summary><img class="badge badge'+i+'" src="'+asset(badge)+'" alt=""><span>'+name+'<small>'+date+'　'+role+'</small></span></summary>'+(photo?'<figure><img class="workimg" src="'+asset(photo)+'" alt="'+caption+'"><figcaption>'+caption+'</figcaption></figure>':'')+'<p>'+txt+'</p>'+(i<2?'<button class=link onclick="selectTab('+i+');openLab()">'+T('查看我为这类任务改写的 Skill ↗','See my related Skill ↗')+'</button>':'')+'</details>'
+ return '<details '+(i?'':'open')+'><summary><img class="badge badge-'+badge.split('.')[0]+'" src="'+asset(badge)+'" alt=""><span>'+name+'<small>'+date+'　'+role+'</small></span></summary>'+(photo?'<figure><img class="workimg" src="'+asset(photo)+'" alt="'+caption+'"><figcaption>'+caption+'</figcaption></figure>':'')+'<p>'+txt+'</p>'+(i<2?'<button class=link onclick="selectTab('+i+');openLab()">'+T('查看我为这类任务改写的 Skill ↗','See my related Skill ↗')+'</button>':'')+'</details>'
  }).join('');
  $('pubs').innerHTML=[['The Organizational Location of Patent Rights: Citation Visibility and Patent Portfolio Composition in Chinese Business Groups','Journal of Engineering and Technology Management'],['From actor trust to governance composition: Public support for multi-actor AI governance','Technology in Society'],['新兴技术风险商业可保条件的形成机制研究','中国保险'],['词元时代下赋能企业先导能力','清华管理评论']].map(([x,y],i)=>'<div class="pub"><button class="journal" onclick="showCover(this)"><img src="'+(window.embedded?.[['jetm-cover.jpg','ti.png','cn.jpg','tmr.jpg'][i]]||'/img/'+['jetm-cover.jpg','ti.png','cn.jpg','tmr.jpg'][i])+'" alt="'+y+'"></button><div><small>'+y+'</small>'+x+'</div></div>').join('');
  menu()
@@ -221,6 +233,34 @@ function selectTab(i){
  $('stage').innerHTML='<small>0'+(i+1)+' / 03　'+skill+'</small><h3>'+question+'</h3><p>'+why+'</p><h4>'+T('我怎么做','My approach')+'</h4><p>'+how+'</p><h4>'+T('拿到什么结果','What I get')+'</h4><p>'+result+'</p><details><summary>'+T('查看工具和源码','Tools and source code')+'</summary><p>SQLite · '+tools+'<br>Stata .dta · '+dta+'</p><div class="refs code-links">'+links+'</div></details>'
 }
 render()
+</script>
+<dialog id="album" aria-labelledby="albumTitle">
+<header><h2 id="albumTitle">个人风采</h2><small id="albumCount"></small><button aria-label="关闭 / Close" id="albumClose">×</button></header>
+<img id="albumPhoto" alt="">
+<footer><button id="prevShot" aria-label="上一张 / Previous">←</button><span aria-live="polite" id="shotCaption"></span><button id="nextShot" aria-label="下一张 / Next">→</button></footer>
+</dialog>
+<script>
+{
+const el=id=>document.getElementById(id),album=el('album'),photo=el('albumPhoto')
+let current=0,startX
+function display(n){
+ current=(n+3)%3
+ const en=document.documentElement.lang==='en'
+ const title=(en?['Presenting on stage','At a Tsinghua University research event','Presenting the Hua Hu An insurance proposal']:['现场演讲','清华大学技术创新研究中心 · 活动现场','“花护安”保险方案展示'])[current]
+ el('albumTitle').textContent=en?'Personal gallery':'个人风采'
+ el('albumCount').textContent='0'+(current+1)+' / 03'
+ photo.alt=el('shotCaption').textContent=title
+ photo.src='/img/p'+(current+1)+'.jpg'
+}
+el('moments').onclick=()=>{display(0);album.showModal()}
+el('albumClose').onclick=()=>album.close()
+el('prevShot').onclick=()=>display(current-1)
+el('nextShot').onclick=()=>display(current+1)
+album.onkeydown=e=>{e.stopPropagation();if(e.key==='ArrowLeft')display(current-1);if(e.key==='ArrowRight')display(current+1)}
+photo.ontouchstart=e=>startX=e.touches[0].clientX
+photo.ontouchend=e=>{const dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>40)display(current-Math.sign(dx))}
+album.onclick=e=>{if(e.target===album)album.close()}
+}
 </script>
   </body>
 </html>
