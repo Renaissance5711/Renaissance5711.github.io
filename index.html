@@ -128,7 +128,7 @@
             <span class="section-number">03</span>
           </div>
         
-          <div class="section-detail-wrapper"><h2 data-en="First-author research">一作研究</h2><p class="note" data-en="Journal covers are illustrative and may differ from the publication issue. Select a cover to enlarge it.">下方展示期刊封面样例，点击可放大。封面期号可能与论文刊期不同。</p><div id=pubs></div></div>
+          <div class="section-detail-wrapper"><h2 data-en="Publications">论文发表</h2><p class="note" data-en="Select an image to enlarge it. JET M and 清华管理评论 use custom title pages. Other covers are illustrative.">点击图片可放大。JET M 和《清华管理评论》使用自排题名页，其余封面仅作期刊展示。</p><div id=pubs></div></div>
 
         </section>
         <div class="fourth-move section-margin"></div>
@@ -193,7 +193,7 @@ function render(){
  const caption=[T('清华大学技术创新研究中心官网 · 校园横幅','Campus banner · Tsinghua RCTI website'),T('园区巡检机器狗','Robotic patrol dog')][i]
  return '<details '+(i?'':'open')+'><summary><img class="badge badge'+i+'" src="'+asset(badge)+'" alt=""><span>'+name+'<small>'+date+'　'+role+'</small></span></summary>'+(photo?'<figure><img class="workimg" src="'+asset(photo)+'" alt="'+caption+'"><figcaption>'+caption+'</figcaption></figure>':'')+'<p>'+txt+'</p>'+(i<3?'<button class=link onclick="selectTab('+i+');openLab()">'+T('查看我为这类任务改写的 Skill ↗','See my related Skill ↗')+'</button>':'')+'</details>'
  }).join('');
- $('pubs').innerHTML=[['From actor trust to governance composition: Public support for multi-actor AI governance','Technology in Society'],['新兴技术风险商业可保条件的形成机制研究','中国保险'],['人工智能保险的国际模式对我国的启示','上海保险']].map(([x,y],i)=>'<div class="pub"><button class="journal" onclick="showCover(this)"><img src="'+(window.embedded?.[['ti.png','cn.jpg','sh.jpg'][i]]||'/img/'+['ti.png','cn.jpg','sh.jpg'][i])+'" alt="'+y+'"></button><div><small>'+y+'</small>'+x+'</div></div>').join('');
+ $('pubs').innerHTML=[['The Organizational Location of Patent Rights: Citation Visibility and Patent Portfolio Composition in Chinese Business Groups','JET M'],['From actor trust to governance composition: Public support for multi-actor AI governance','Technology in Society'],['新兴技术风险商业可保条件的形成机制研究','中国保险'],['词元时代下赋能企业先导能力','清华管理评论']].map(([x,y],i)=>'<div class="pub"><button class="journal" onclick="showCover(this)"><img src="'+(window.embedded?.[['jetm.jpg','ti.png','cn.jpg','sh.jpg'][i]]||'/img/'+['jetm.jpg','ti.png','cn.jpg','sh.jpg'][i])+'" alt="'+y+'"></button><div><small>'+y+'</small>'+x+'</div></div>').join('');
  menu()
 }
 function menu(){
